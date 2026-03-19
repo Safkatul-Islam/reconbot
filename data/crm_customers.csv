@@ -1,0 +1,13 @@
+CustomerID,CustomerName,ContactEmail,Phone,Status,AssignedRep,ContractValue
+C-101,Acme Corp,john@acme.com,555-0101,Active,Sarah Chen,120000
+C-102,Globex Industries,mike@globex.com,555-0102,Active,James Wilson,85000
+C-103,Initech,peter@initech.com,555-0103,Active,Sarah Chen,200000
+C-104,Umbrella Ltd,alice@umbrella.com,555-0104,Active,Maria Lopez,150000
+C-105,Wayne Enterprises,bruce@wayne.com,555-0105,Active,James Wilson,500000
+C-106,Stark Industries,tony@stark.com,555-0106,Churned,Maria Lopez,0
+C-107,Cyberdyne Systems,miles@cyberdyne.com,555-0107,Active,Sarah Chen,95000
+C-108,Soylent Corp,rachel@soylent.com,555-0108,Active,James Wilson,175000
+C-109,Oscorp,norman@oscorp.com,555-0109,Paused,Maria Lopez,60000
+C-110,Massive Dynamic,walter@massive.com,555-0110,Active,Sarah Chen,300000
+C-111,Weyland-Yutani,ellen@weyland.com,555-0111,Active,James Wilson,220000
+C-112,Tyrell Corp,deckard@tyrell.com,555-0112,Active,Maria Lopez,180000

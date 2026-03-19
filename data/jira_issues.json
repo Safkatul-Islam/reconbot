@@ -1,0 +1,90 @@
+[
+  {
+    "key": "NEXUS-1",
+    "summary": "Acme Corp - Platform Migration",
+    "assignee": "Sarah Chen",
+    "status": "In Progress",
+    "customerLabel": "C-101",
+    "storyPoints": 13
+  },
+  {
+    "key": "NEXUS-2",
+    "summary": "Globex Industries - API Integration",
+    "assignee": "Maria Lopez",
+    "status": "In Progress",
+    "customerLabel": "C-102",
+    "storyPoints": 8
+  },
+  {
+    "key": "NEXUS-3",
+    "summary": "Initech - Dashboard Setup",
+    "assignee": "Sarah Chen",
+    "status": "Done",
+    "customerLabel": "C-103",
+    "storyPoints": 5
+  },
+  {
+    "key": "NEXUS-4",
+    "summary": "Umbrella Ltd - Security Audit",
+    "assignee": "Maria Lopez",
+    "status": "In Progress",
+    "customerLabel": "C-104",
+    "storyPoints": 8
+  },
+  {
+    "key": "NEXUS-5",
+    "summary": "Wayne Enterprises - Full Deployment",
+    "assignee": "James Wilson",
+    "status": "To Do",
+    "customerLabel": "C-105",
+    "storyPoints": 21
+  },
+  {
+    "key": "NEXUS-6",
+    "summary": "Stark Industries - Support Contract",
+    "assignee": "Maria Lopez",
+    "status": "In Progress",
+    "customerLabel": "C-106",
+    "storyPoints": 3
+  },
+  {
+    "key": "NEXUS-7",
+    "summary": "Cyberdyne Systems - ML Pipeline",
+    "assignee": "James Wilson",
+    "status": "In Progress",
+    "customerLabel": "C-107",
+    "storyPoints": 13
+  },
+  {
+    "key": "NEXUS-8",
+    "summary": "Soylent Corp - Data Migration",
+    "assignee": "James Wilson",
+    "status": "In Progress",
+    "customerLabel": "C-108",
+    "storyPoints": 8
+  },
+  {
+    "key": "NEXUS-10",
+    "summary": "Massive Dynamic - Enterprise Setup",
+    "assignee": "Sarah Chen",
+    "status": "In Progress",
+    "customerLabel": "C-110",
+    "storyPoints": 21
+  },
+  {
+    "key": "NEXUS-11",
+    "summary": "Weyland-Yutani - Compliance Review",
+    "assignee": "James Wilson",
+    "status": "In Progress",
+    "customerLabel": "C-111",
+    "storyPoints": 13
+  },
+  {
+    "key": "NEXUS-12",
+    "summary": "Tyrell Corp - AI Module",
+    "assignee": "Maria Lopez",
+    "status": "In Progress",
+    "customerLabel": "C-112",
+    "storyPoints": 8
+  }
+]

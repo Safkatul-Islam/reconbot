@@ -1,0 +1,13 @@
+InvoiceID,CustomerID,CustomerName,Amount,DueDate,PaymentStatus,BillingEmail
+INV-001,C-101,Acme Corporation,120000,2026-03-01,Paid,john@acme.com
+INV-002,C-102,Globex Industries,85000,2026-03-15,Paid,mike@globex.net
+INV-003,C-103,Initech,180000,2026-02-28,Overdue,peter@initech.com
+INV-004,C-104,Umbrella Ltd,150000,2026-03-10,Paid,alice@umbrella.com
+INV-005,C-105,Wayne Enterprise,500000,2026-04-01,Pending,bruce@wayne.com
+INV-006,C-106,Stark Industries,45000,2026-01-15,Paid,tony@stark.com
+INV-007,C-107,Cyberdyne Systems,95000,2026-03-20,Pending,miles@cyberdyne.com
+INV-008,C-108,Soylent Corporation,175000,2026-02-15,Paid,rachel@soylent.com
+INV-009,C-109,Oscorp,60000,2026-03-05,Paid,norman@oscorp.com
+INV-010,C-110,Massive Dynamic,300000,2026-03-25,Pending,walt@massive.com
+INV-011,C-111,Weyland-Yutani,220000,2026-04-10,Pending,ellen@weyland.com
+INV-012,C-113,Phoenix Group,50000,2026-03-30,Pending,dan@phoenix.com

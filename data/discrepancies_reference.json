@@ -1,0 +1,153 @@
+{
+  "description": "Seeded discrepancies reference for ReconBot verification. 14 total discrepancies across CRM, Billing, and JIRA data sources for fictional company Nexus Solutions.",
+  "discrepancies": [
+    {
+      "id": 1,
+      "type": "name_mismatch",
+      "severity": "low",
+      "customer": "C-101",
+      "sources": ["CRM", "Billing"],
+      "detail": "CRM has 'Acme Corp', Billing has 'Acme Corporation'",
+      "field": "CustomerName"
+    },
+    {
+      "id": 2,
+      "type": "email_mismatch",
+      "severity": "medium",
+      "customer": "C-102",
+      "sources": ["CRM", "Billing"],
+      "detail": "CRM has 'mike@globex.com', Billing has 'mike@globex.net'",
+      "field": "ContactEmail/BillingEmail"
+    },
+    {
+      "id": 3,
+      "type": "amount_mismatch",
+      "severity": "high",
+      "customer": "C-103",
+      "sources": ["CRM", "Billing"],
+      "detail": "CRM ContractValue is 200000, Billing Amount is 180000 (difference of 20000)",
+      "field": "ContractValue/Amount"
+    },
+    {
+      "id": 4,
+      "type": "status_conflict",
+      "severity": "high",
+      "customer": "C-103",
+      "sources": ["CRM", "Billing"],
+      "detail": "CRM Status is 'Active', Billing PaymentStatus is 'Overdue' — active customer with overdue invoice",
+      "field": "Status/PaymentStatus"
+    },
+    {
+      "id": 5,
+      "type": "name_mismatch",
+      "severity": "low",
+      "customer": "C-105",
+      "sources": ["CRM", "Billing"],
+      "detail": "CRM has 'Wayne Enterprises', Billing has 'Wayne Enterprise' (missing trailing 's')",
+      "field": "CustomerName"
+    },
+    {
+      "id": 6,
+      "type": "amount_mismatch",
+      "severity": "critical",
+      "customer": "C-106",
+      "sources": ["CRM", "Billing"],
+      "detail": "CRM ContractValue is 0 (Churned), Billing Amount is 45000 — billing a churned customer",
+      "field": "ContractValue/Amount"
+    },
+    {
+      "id": 7,
+      "type": "status_conflict",
+      "severity": "critical",
+      "customer": "C-106",
+      "sources": ["CRM", "Billing", "JIRA"],
+      "detail": "CRM Status is 'Churned', Billing PaymentStatus is 'Paid', JIRA status is 'In Progress' — churned customer with active billing and active project work",
+      "field": "Status"
+    },
+    {
+      "id": 8,
+      "type": "name_mismatch",
+      "severity": "low",
+      "customer": "C-108",
+      "sources": ["CRM", "Billing"],
+      "detail": "CRM has 'Soylent Corp', Billing has 'Soylent Corporation'",
+      "field": "CustomerName"
+    },
+    {
+      "id": 9,
+      "type": "status_conflict",
+      "severity": "medium",
+      "customer": "C-109",
+      "sources": ["CRM", "Billing"],
+      "detail": "CRM Status is 'Paused', Billing PaymentStatus is 'Paid' — paused customer showing as paid",
+      "field": "Status/PaymentStatus"
+    },
+    {
+      "id": 10,
+      "type": "email_mismatch",
+      "severity": "medium",
+      "customer": "C-110",
+      "sources": ["CRM", "Billing"],
+      "detail": "CRM has 'walter@massive.com', Billing has 'walt@massive.com'",
+      "field": "ContactEmail/BillingEmail"
+    },
+    {
+      "id": 11,
+      "type": "missing_record",
+      "severity": "high",
+      "customer": "C-113",
+      "sources": ["Billing"],
+      "detail": "Invoice INV-012 references CustomerID C-113 (Phoenix Group) which does not exist in CRM",
+      "field": "CustomerID"
+    },
+    {
+      "id": 12,
+      "type": "assignee_mismatch",
+      "severity": "medium",
+      "customer": "C-102",
+      "sources": ["CRM", "JIRA"],
+      "detail": "CRM AssignedRep is 'James Wilson', JIRA assignee is 'Maria Lopez' for NEXUS-2",
+      "field": "AssignedRep/assignee"
+    },
+    {
+      "id": 13,
+      "type": "assignee_mismatch",
+      "severity": "medium",
+      "customer": "C-107",
+      "sources": ["CRM", "JIRA"],
+      "detail": "CRM AssignedRep is 'Sarah Chen', JIRA assignee is 'James Wilson' for NEXUS-7",
+      "field": "AssignedRep/assignee"
+    },
+    {
+      "id": 14,
+      "type": "missing_record",
+      "severity": "medium",
+      "customer": "C-109",
+      "sources": ["CRM"],
+      "detail": "Customer C-109 (Oscorp) exists in CRM but has no corresponding JIRA issue — no project work tracked",
+      "field": "JIRA issue"
+    }
+  ],
+  "summary": {
+    "total": 14,
+    "by_severity": {
+      "critical": 2,
+      "high": 3,
+      "medium": 5,
+      "low": 3
+    },
+    "by_type": {
+      "name_mismatch": 3,
+      "email_mismatch": 2,
+      "amount_mismatch": 2,
+      "status_conflict": 3,
+      "assignee_mismatch": 2,
+      "missing_record": 2
+    },
+    "by_source_pair": {
+      "CRM_vs_Billing": 10,
+      "CRM_vs_JIRA": 3,
+      "CRM_vs_Billing_vs_JIRA": 1
+    }
+  }
+}
